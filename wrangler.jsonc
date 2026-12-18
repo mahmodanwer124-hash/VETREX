@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vetrex",
+  "compatibility_date": "2026-12-18",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  }
+}
